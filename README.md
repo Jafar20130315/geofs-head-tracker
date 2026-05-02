@@ -20,7 +20,6 @@ No TrackIR. No VR headset. Just your webcam.
 
 - 🔴 **Zero hardware** — works with any webcam
 - 👁️ **Real-time face tracking** via MediaPipe
-- 🎯 **Dead zone** in center — camera stays still when your head is steady
 - ↔️ **Asymmetric sensitivity** — wider range to the right (pilot sits on the left)
 - 🔄 **Smooth interpolation** — no jitter or snapping
 - ⌨️ **Toggle on/off** with a single key press
@@ -31,7 +30,7 @@ No TrackIR. No VR headset. Just your webcam.
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) for your browser
 2. Click **"Create new script"** in Tampermonkey
-3. Paste the contents of `geofs-head-tracker.user.js`
+3. Paste the contents of `tracker.user.js`
 4. Save and go to [GeoFS](https://www.geo-fs.com)
 
 ---
