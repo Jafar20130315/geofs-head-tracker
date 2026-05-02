@@ -56,14 +56,12 @@ const SENSITIVITY_LEFT  = 700;  // Horizontal sensitivity (left)
 const SENSITIVITY_RIGHT = 1000; // Horizontal sensitivity (right — wider for cockpit)
 const SENSITIVITY_Y     = 150;  // Vertical sensitivity
 const SMOOTHING         = 0.08; // 0.1 = smooth, 0.5 = instant
-const DEADZONE          = 0.08; // Dead zone size (higher = more stable center)
 ```
 
 | Setting | Description |
 |---|---|
 | `SENSITIVITY_LEFT/RIGHT` | How far the camera turns per head movement |
 | `SMOOTHING` | Lower = smoother but slower. Higher = faster but may shake |
-| `DEADZONE` | How much your head can move before the camera reacts |
 
 ---
 
@@ -90,7 +88,6 @@ const DEADZONE          = 0.08; // Dead zone size (higher = more stable center)
 
 - Sit in front of your webcam so your face is centered
 - Good lighting improves tracking significantly
-- If camera shakes — increase `DEADZONE` to `0.12`
 - If camera is too slow — increase `SMOOTHING` to `0.15`
 - Works best in **cockpit view** (mode 1 in GeoFS)
 
